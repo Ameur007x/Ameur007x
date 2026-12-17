@@ -22,6 +22,7 @@ Node.js, TypeScript, React, Next.js, Fastify, SQLite, Drizzle, Gemini API, Whats
 ## Find me
 
 - Website: [rcaisolu.com](https://rcaisolu.com)
+- Email: [ameur@rcaisolu.com](mailto:ameur@rcaisolu.com)
 - LinkedIn: [Ameur Chennana](https://www.linkedin.com/in/ameur-chennana-2b7595382)
 - Company page: [RC AI Solutions on LinkedIn](https://www.linkedin.com/company/rc-ai-solutions)
 - Instagram: [@rc_ai_solutions](https://www.instagram.com/rc_ai_solutions)
